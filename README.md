@@ -100,6 +100,10 @@ The dataset includes a wide range of clinical, genetic, lifestyle, and demograph
 
 **Target variable:** `Target` — The **type of diabetes** (multi-class classification)
 
+**📦 Dataset Source:**  
+The dataset used in this project is publicly available on Kaggle:  
+🔗 [Diabetes Dataset by Ankit Batra — Kaggle](https://www.kaggle.com/datasets/ankitbatra1210/diabetes-dataset/data)
+
 ---
 
 ## 📈 Evaluation Metrics
